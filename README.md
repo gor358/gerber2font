@@ -14,6 +14,10 @@ centreline  +  disc(aperture/2)  ->  filled contour
 Because the disc is round, every stroke end and every corner comes out round
 automatically. No square caps, no mitred joins — ever.
 
+## Download
+
+Pre-built Windows x64 installers are available on the [Releases](https://github.com) page.
+
 ## Install
 
 ```bash
