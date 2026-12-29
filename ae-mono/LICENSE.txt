@@ -1,0 +1,8 @@
+Copyright 2026 A2E Tech Limited. All rights reserved.
+
+This licence covers the folder ae-mono: the font "ae mono", its Gerber files
+and skeletons, and the ae logo. The MIT licence of the repository covers the
+program gerber2font and not this folder.
+
+The ae logo (U+E000 and U+E001, ae-logo.gbr) is the mark of A2E Tech Limited.
+Its use needs written permission: info@a2e.tech
